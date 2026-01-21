@@ -1,0 +1,24 @@
+{
+"name": "crud",
+"version": "1.0.0",
+"description": "Country search application",
+"main": "index.js",
+"homepage": "https://rossYan83.github.io/CRUD",
+"scripts": {
+"dev": "parcel src/.html",
+"build": "parcel build src/.html --public-url /CRUD/",
+"predeploy": "npm run build",
+"deploy": "gh-pages -d dist"
+},
+"keywords": [],
+"author": "",
+"license": "ISC",
+"dependencies": {
+"lodash.debounce": "^4.0.8",
+"@pnotify/core": "^5.2.0"
+},
+"devDependencies": {
+"parcel-bundler": "^1.12.5",
+"gh-pages": "^6.3.0"
+}
+}
